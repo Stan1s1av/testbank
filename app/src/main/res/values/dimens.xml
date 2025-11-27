@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="pageMargin">16dp</dimen>
+    <dimen name="pageOffset">40dp</dimen>
+    <dimen name="dot_size">6dp</dimen>
+    <dimen name="dot_spacing">2dp</dimen>
+</resources>

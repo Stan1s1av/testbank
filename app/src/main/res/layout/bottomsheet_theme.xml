@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="?attr/colorSurface"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Оберіть тему"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="?attr/colorPrimary"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="?attr/colorOnSurface"
+        android:alpha="0.2"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/optionLight"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🌞  Світла"
+        android:textSize="18sp"
+        android:textColor="?attr/colorOnBackground"
+        android:paddingVertical="10dp"
+        android:gravity="center"
+        android:background="?attr/selectableItemBackground" />
+
+    <TextView
+        android:id="@+id/optionDark"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🌙  Темна"
+        android:textSize="18sp"
+        android:textColor="?attr/colorOnBackground"
+        android:paddingVertical="10dp"
+        android:gravity="center"
+        android:background="?attr/selectableItemBackground" />
+
+    <TextView
+        android:id="@+id/optionSystem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚙️  Як у системи"
+        android:textSize="18sp"
+        android:textColor="?attr/colorOnBackground"
+        android:paddingVertical="10dp"
+        android:gravity="center"
+        android:background="?attr/selectableItemBackground" />
+
+</LinearLayout>

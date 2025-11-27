@@ -1,0 +1,33 @@
+<resources>
+    <!-- 🌟 Основна палітра -->
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryContainer">#303F9F</color>
+    <color name="colorSecondary">#448AFF</color>
+
+    <!-- 🌞 Світла тема -->
+    <color name="colorBackgroundLight">#FFFFFF</color>
+    <color name="colorSurfaceLight">#F5F5F5</color>
+    <color name="colorOnPrimaryLight">#FFFFFF</color>
+    <color name="colorOnBackgroundLight">#000000</color>
+    <color name="colorOnSurfaceLight">#212121</color>
+    <color name="colorTransactionPositiveLight">#00A000</color>
+    <color name="colorTransactionNegativeLight">#D32F2F</color>
+    <color name="colorTransactionCanceledLight">#757575</color>
+
+    <!-- 🌙 Темна тема -->
+    <color name="colorBackgroundDark">#121212</color>
+    <color name="colorSurfaceDark">#1E1E1E</color>
+    <color name="colorOnPrimaryDark">#FFFFFF</color>
+    <color name="colorOnBackgroundDark">#E0E0E0</color>
+    <color name="colorOnSurfaceDark">#E0E0E0</color>
+    <color name="colorTransactionPositiveDark">#4CAF50</color>
+    <color name="colorTransactionNegativeDark">#FF5252</color>
+    <color name="colorTransactionCanceledDark">#B0BEC5</color>
+
+    <!-- 🧩 Додаткові нейтральні кольори  -->
+    <color name="colorError">#FF5252</color>
+    <color name="colorSuccess">#4CAF50</color>
+    <color name="colorDivider">#BDBDBD</color>
+
+
+</resources>

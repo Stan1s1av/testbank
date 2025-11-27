@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:fitsSystemWindows="true"
+    tools:context=".RegisterActivity">
+
+    <!-- Верхня панель -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorPrimary"
+        android:fitsSystemWindows="true"
+        android:elevation="8dp">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@android:color/transparent"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+
+            <TextView
+                android:id="@+id/toolbar_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TestBank"
+                android:textColor="?attr/colorOnPrimary"
+                android:textSize="20sp"
+                android:fontFamily="@font/saira_light"
+                android:layout_gravity="center"
+                android:textStyle="bold"/>
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Основний контент -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="?attr/actionBarSize"
+        android:background="?attr/colorSurface">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <!-- Заголовок -->
+            <TextView
+                android:id="@+id/textTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Реєстрація"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorPrimary"
+                android:layout_marginBottom="30dp"
+                android:fontFamily="@font/saira_light" />
+
+            <!-- Прізвище -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Прізвище"
+                android:textColor="?attr/colorOnBackground"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/editTextSurname"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Введіть прізвище"
+                android:background="@drawable/edittext_bg"
+                android:textColor="?attr/colorOnBackground"
+                android:textColorHint="?attr/colorOnSurface"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Ім’я -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ім’я"
+                android:textColor="?attr/colorOnBackground"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/editTextName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Введіть ім’я"
+                android:background="@drawable/edittext_bg"
+                android:textColor="?attr/colorOnBackground"
+                android:textColorHint="?attr/colorOnSurface"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- По-батькові -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="По-батькові"
+                android:textColor="?attr/colorOnBackground"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/editTextPatronymic"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Введіть по-батькові"
+                android:background="@drawable/edittext_bg"
+                android:textColor="?attr/colorOnBackground"
+                android:textColorHint="?attr/colorOnSurface"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Електронна пошта -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Електронна пошта"
+                android:textColor="?attr/colorOnBackground"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/editTextEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="example@gmail.com"
+                android:inputType="textEmailAddress"
+                android:background="@drawable/edittext_bg"
+                android:textColor="?attr/colorOnBackground"
+                android:textColorHint="?attr/colorOnSurface"
+                android:padding="12dp" />
+
+            <TextView
+                android:id="@+id/textEmailError"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="?attr/colorError"
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Пароль -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Пароль"
+                android:textColor="?attr/colorOnBackground"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/editTextPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Пароль з 8–32 символів"
+                android:inputType="textPassword"
+                android:background="@drawable/edittext_bg"
+                android:textColor="?attr/colorOnBackground"
+                android:textColorHint="?attr/colorOnSurface"
+                android:padding="12dp" />
+
+            <TextView
+                android:id="@+id/textPasswordError"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="?attr/colorError"
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Помилка про незаповнені поля -->
+            <TextView
+                android:id="@+id/textIncompleteError"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="?attr/colorError"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="10dp" />
+
+            <!-- Кнопка -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonRegister"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Зареєструватися"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:backgroundTint="?attr/colorPrimary"
+                android:textColor="?attr/colorOnPrimary"
+                android:padding="12dp" />
+        </LinearLayout>
+    </ScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

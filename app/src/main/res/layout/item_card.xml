@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="@drawable/bg_card"
+    android:elevation="8dp"
+    android:clipToOutline="true">
+
+    <!-- Назва банку -->
+    <TextView
+        android:id="@+id/textBankName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TestBank"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:gravity="end"
+        android:fontFamily="@font/saira_light" />
+
+    <!-- Номер картки -->
+    <TextView
+        android:id="@+id/textCardNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="8888 4445 8684 5598"
+        android:textColor="@android:color/white"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Тип картки -->
+    <TextView
+        android:id="@+id/textCardType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VISA"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:gravity="end"
+        android:fontFamily="@font/saira_light" />
+
+</LinearLayout>

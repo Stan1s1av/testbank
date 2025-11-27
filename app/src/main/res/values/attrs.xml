@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 🎨 Власні атрибути для теми -->
+    <attr name="colorTransactionPositive" format="color" />
+    <attr name="colorTransactionNegative" format="color" />
+    <attr name="colorTransactionCanceled" format="color" />
+</resources>

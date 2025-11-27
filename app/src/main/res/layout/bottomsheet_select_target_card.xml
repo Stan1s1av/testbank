@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_bottomsheet"
+    android:padding="20dp">
+
+    <!-- Заголовок -->
+    <TextView
+        android:id="@+id/textTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Куди переказати залишок?"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="?attr/colorPrimary"
+        android:gravity="center"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Інфо про суму -->
+    <TextView
+        android:id="@+id/textAmountInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Сума до переказу: 0,00 ₴"
+        android:textSize="16sp"
+        android:textColor="?attr/colorOnBackground"
+        android:gravity="center"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Роздільна лінія -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="?attr/colorOnSurface"
+        android:alpha="0.2"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Список карток для вибору -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerTargetCards"
+        android:layout_width="match_parent"
+        android:layout_height="240dp"
+        android:overScrollMode="never"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Кнопки -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonCancel"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Скасувати" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonOk"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:text="Переказати"
+            android:textColor="?attr/colorOnPrimary"
+            android:backgroundTint="?attr/colorPrimary" />
+    </LinearLayout>
+
+</LinearLayout>
